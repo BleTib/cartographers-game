@@ -1,0 +1,39 @@
+# Environment & secrets
+.env
+.venv/
+venv/
+node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Node / Frontend
+web/dist/
+web/.vite/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+
+# Project specific
+*.db
+db.sqlite3
+server/logs/
+*.log
+*.ipynb
+
+# Claude Code
+.claude/
+
+# Test caches
+.pytest_cache/
+htmlcov/
+.coverage

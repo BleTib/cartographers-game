@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🗺️</text></svg>">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Living Atlas | Cartographer's Workspace</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,600;0,700;1,400&family=Work+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-primary-fixed-variant": "#2f4d38",
+              "surface-container": "#f7eed2",
+              "on-secondary-fixed": "#001c3b",
+              "primary-fixed-dim": "#adcfb3",
+              "error": "#ba1a1a",
+              "inverse-on-surface": "#faf0d5",
+              "on-surface": "#1f1c0b",
+              "on-primary": "#ffffff",
+              "surface-container-highest": "#ebe2c8",
+              "tertiary": "#745b00",
+              "on-primary-container": "#99ba9f",
+              "tertiary-fixed-dim": "#eac243",
+              "on-tertiary-fixed": "#241a00",
+              "surface-container-high": "#f1e8cd",
+              "on-secondary-fixed-variant": "#2d486d",
+              "on-surface-variant": "#424842",
+              "surface-container-lowest": "#ffffff",
+              "inverse-primary": "#adcfb3",
+              "on-tertiary-fixed-variant": "#574500",
+              "secondary-fixed-dim": "#adc8f5",
+              "outline": "#727972",
+              "inverse-surface": "#35301e",
+              "secondary-container": "#b5d0fd",
+              "primary": "#163421",
+              "surface-tint": "#46654f",
+              "outline-variant": "#c2c8c0",
+              "surface": "#fff9ed",
+              "on-secondary-container": "#3e5980",
+              "primary-container": "#2d4b36",
+              "on-error-container": "#93000a",
+              "surface-bright": "#fff9ed",
+              "on-tertiary-container": "#4f3d00",
+              "secondary": "#455f87",
+              "on-error": "#ffffff",
+              "error-container": "#ffdad6",
+              "surface-container-low": "#fcf3d8",
+              "tertiary-fixed": "#ffe089",
+              "on-secondary": "#ffffff",
+              "surface-dim": "#e2dabf",
+              "on-tertiary": "#ffffff",
+              "tertiary-container": "#cda729",
+              "background": "#fff9ed",
+              "surface-variant": "#ebe2c8",
+              "on-primary-fixed": "#03210f",
+              "secondary-fixed": "#d5e3ff",
+              "on-background": "#1f1c0b",
+              "primary-fixed": "#c8ebce"
+            },
+            fontFamily: {
+              "headline": ["Newsreader"],
+              "body": ["Work Sans"],
+              "label": ["Work Sans"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+  </head>
+  <body>
+    <script>if(localStorage.getItem('cartographers.dark-mode')==='true')document.documentElement.classList.add('dark')</script>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
